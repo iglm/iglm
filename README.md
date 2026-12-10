@@ -50,3 +50,11 @@ El catálogo completo y actualizado de la Editorial Tabares Franco está en [luc
 - 🌍 Sitio web: [IGLM — Software y Asesoría Agrícola](https://iglm.github.io/)
 - 🌐 Editorial Tabares Franco: [lucasmateo.cloud](https://lucasmateo.cloud)
 - 🪪 ORCID: [0000-0002-9662-2087](https://orcid.org/0000-0002-9662-2087)
+
+## Proyectos públicos
+
+- 📚 Libros y editorial: https://lucasmateo.cloud
+- 🧩 [gembridge-companion](https://github.com/iglm/gembridge-companion) — servidor MCP compañero de flujo de trabajo (MIT).
+- 🔌 [gembridge-adapters](https://github.com/iglm/gembridge-adapters) — adaptadores de configuración MCP por cliente (MIT).
+- 🌉 [GemBridge](https://github.com/iglm/GemBridge) — fork de GemBridge (MIT).
+- 🌐 [iglm.github.io](https://iglm.github.io) — página de proyectos y apps agrícolas.
