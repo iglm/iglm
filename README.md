@@ -58,3 +58,10 @@ El catálogo completo y actualizado de la Editorial Tabares Franco está en [luc
 - 🔌 [gembridge-adapters](https://github.com/iglm/gembridge-adapters) — adaptadores de configuración MCP por cliente (MIT).
 - 🌉 [GemBridge](https://github.com/iglm/GemBridge) — fork de GemBridge (MIT).
 - 🌐 [iglm.github.io](https://iglm.github.io) — página de proyectos y apps agrícolas.
+
+## En qué estoy trabajando ahora
+
+- Libros técnicos gratuitos y artículos como embudo de autoridad.
+- Cursos prácticos y podcast a partir de capítulos verificados.
+- GemBridge + gembridge-companion: agentes remotos con misiones, evidencia, compuerta de entrega y ahorro de cuota.
+- Apps agrícolas offline-first para campo colombiano.
