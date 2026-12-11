@@ -1,67 +1,49 @@
-# Hola, soy Lucas Mateo Tabares Franco
+# Lucas Mateo Tabares Franco
 
-**Ingeniero Agrónomo** (Universidad de Caldas), dedicado a la extensión rural y la asistencia técnica, a la investigación científica independiente y a la edición de libros técnicos de agricultura tropical. Trabajo donde se cruzan el campo y la tecnología: acompañamiento técnico a productores y herramientas digitales pensadas para el productor.
+**Ingeniero Agrónomo** (Universidad de Caldas) · Autor y editor técnico · Constructor de agentes de IA y herramientas verificables
 
-- ORCID: [0000-0002-9662-2087](https://orcid.org/0000-0002-9662-2087)
+Trabajo donde se cruzan el campo, la ciencia abierta y el software: extensión rural en Colombia, libros técnicos con DOI, aplicaciones para productores y sistemas multiagente que no se estancan en silencio.
 
-## Prioridad de producción
+- 🌐 Sitio y editorial: [lucasmateo.cloud](https://lucasmateo.cloud)
+- 🪪 ORCID: [0000-0002-9662-2087](https://orcid.org/0000-0002-9662-2087)
+- 📖 Catálogo en Zenodo: [Tabares Franco](https://zenodo.org/search?q=Tabares%20Franco)
 
-La prioridad principal es la **producción de artículos y libros**, especialmente sobre agricultura tropical, investigación aplicada y experiencia de campo.
+## Lo nuevo
 
-Los **videos y cómics** se producirán después: quedan **de último en la fila** frente a la producción editorial escrita.
+### 🤖 Agentes de IA que trabajan, no solo responden
+
+- **[agent-ops-verification](https://github.com/iglm/agent-ops-verification)** — watchdogs, leases, veredictos firmados y patrones anti-estancamiento para sistemas multiagente (MIT). Núcleo abierto de una skill comercial en preparación para el marketplace Agensi: *Test Gap Review*, *Content Decay Triage* y *Agent Ops Verification*.
+- **[gembridge-companion](https://github.com/iglm/gembridge-companion)** — servidor MCP compañero de flujo de trabajo: misiones, compuertas de entrega, evidencia y ahorro de cuota (MIT).
+- **[cola-restaurante-misiones](https://github.com/iglm/cola-restaurante-misiones)** — cola FIFO tipo restaurante para personas y agentes: ticket al llegar, un pedido en el fogón, cierre solo con evidencia.
+- **[gembridge-adapters](https://github.com/iglm/gembridge-adapters)** — adaptadores de configuración MCP por cliente (MIT).
+
+### 🌉 GemBridge
+
+Contribuidor de **[GemBridge](https://github.com/mingzi206-gh/GemBridge)** (puente MCP entre clientes IA en la nube y repositorios locales): 4 pull requests fusionados — compuerta de verificación en el tablero de colaboración, reportes estructurados, registro de esquemas por herramienta y lectura condicional con `known_etag` — y el diseño de refresco de herramientas en caché adoptado aguas arriba con coautoría. Mi fork con la integración de la casa: **[iglm/GemBridge](https://github.com/iglm/GemBridge)**.
+
+Meta 2026–2027: **120 pull requests fusionados** en repositorios ajenos, con correcciones sustantivas, pruebas y verificación cruzada. Nada de spam: cada PR reproduce un problema real antes de corregirlo.
+
+### 📚 Libros técnicos en acceso abierto
+
+**[Catálogo abierto de libros](https://github.com/iglm/lucas-mateo-books-catalog)** — 115 libros con DOI de Zenodo verificado, en README, JSON y CSV: café, cacao, aguacate Hass, plátano, suelos, riego, microbiología, poscosecha y agricultura tropical, escritos desde la práctica de campo y la evidencia verificada. Ediciones actualizadas cada año, lectura libre en [lucasmateo.cloud](https://lucasmateo.cloud).
+
+### 📱 Apps y herramientas de campo
+
+- **[Finca Cafetera](https://github.com/iglm/finca-bean-ledger)** — libro digital de la finca cafetera: lotes, labores, recolección y liquidación, beneficio, ingresos, egresos e inventario, con costo por arroba y punto de equilibrio. App: [finca-bean-ledger.lovable.app](https://finca-bean-ledger.lovable.app)
+- **[agro-field-tools](https://github.com/iglm/agro-field-tools)** — herramientas de campo verificables: calculadora de ácidos húmicos con fuente y DOI, biodigestor en caneca y sondeo de broca/roya (MIT).
+- **[iglm.github.io](https://iglm.github.io)** — páginas públicas de proyectos y apps agrícolas.
 
 ## A qué me dedico
 
 - ☕ **Caficultura y extensión rural:** monitoreo de broca y roya, planificación de labores, gestión de cosechas y administración de fincas cafeteras.
-- 🧪 **Ácidos húmicos:** producción a partir de leonardita e hidróxido de potasio (KOH), e investigación aplicada de su uso en café, aguacate y plátano/banano.
-- 📱 **Tecnología para el campo:** aplicaciones móviles y herramientas web que resuelven problemas reales del agro colombiano.
-- 📚 **Edición técnica:** autor y editor de libros de agricultura tropical, publicados en acceso abierto.
+- 🧪 **Ácidos húmicos:** producción a partir de leonardita e hidróxido de potasio (KOH), investigación aplicada en café, aguacate y plátano/banano.
+- 📚 **Edición técnica:** autor y editor de libros de agricultura tropical en acceso abierto, con DOI propio.
+- 🤖 **Sistemas multiagente:** delegación con verificación, timbres de despertar, compuertas de evidencia y skills vendibles para agentes.
 
-## Editorial Tabares Franco
+## Principios de trabajo
 
-Editorial Tabares Franco es mi proyecto editorial: un catálogo de libros técnicos de agricultura tropical —café, cacao, aguacate Hass, plátano, suelos, riego, microbiología y poscosecha, entre otros temas— escritos desde la práctica de campo y la evidencia verificada.
+Evidencia antes que afirmación · quien produce no se aprueba · lo no verificado se marca `[por verificar]` · código abierto con licencia clara · sin spam en contribuciones.
 
-Todos los títulos se publican en acceso abierto, con DOI propio, para lectura libre.
+---
 
-- 🌐 Sitio de la editorial: [lucasmateo.cloud](https://lucasmateo.cloud)
-- 📖 Catálogo completo en Zenodo: [zenodo.org — Tabares Franco](https://zenodo.org/search?q=Tabares%20Franco)
-
-## Proyecto destacado
-
-### ☕ Finca Cafetera — Libro de la finca
-
-El libro digital de la finca cafetera: fincas y lotes, actividades y labores, recolección con planilla y liquidación, calidad y beneficio con factor de rendimiento, ingresos, egresos, ventas e inventario — con el **costo por arroba** y el **punto de equilibrio** calculados a partir de los registros.
-
-- 🌐 Sitio del proyecto: https://iglm.github.io/finca-cafetera/
-- 📲 Aplicación: https://finca-bean-ledger.lovable.app
-- 🔒 [Política de Privacidad](https://iglm.github.io/privacidad/) · [Términos de uso](https://iglm.github.io/terminos/)
-
-## 📚 Libros
-
-Autor de libros técnicos, cada uno con su edición interactiva viva y su aplicación complementaria, y con ediciones actualizadas cada año. Entre ellos:
-
-- 🧪 **Ácidos húmicos en Colombia** — producción desde leonardita con KOH, fundamentos, suelo, planta, dosis y regulación, con evidencia verificada y fichas de campo. App complementaria: *Humatos Prácticos*, calculadora de dosis y producción.
-- 🍌 **El cultivo del plátano** — el cultivo con alcance mundial para el lector colombiano, con énfasis en la asociación plátano–café: 7 partes, 26 capítulos y fichas de campo. App complementaria: *Costos de Plátano*.
-
-El catálogo completo y actualizado de la Editorial Tabares Franco está en [lucasmateo.cloud](https://lucasmateo.cloud) y en [Zenodo](https://zenodo.org/search?q=Tabares%20Franco).
-
-## Más
-
-- 🌍 Sitio web: [IGLM — Software y Asesoría Agrícola](https://iglm.github.io/)
-- 🌐 Editorial Tabares Franco: [lucasmateo.cloud](https://lucasmateo.cloud)
-- 🪪 ORCID: [0000-0002-9662-2087](https://orcid.org/0000-0002-9662-2087)
-
-## Proyectos públicos
-
-- 📚 Libros y editorial: https://lucasmateo.cloud
-- 🧩 [gembridge-companion](https://github.com/iglm/gembridge-companion) — servidor MCP compañero de flujo de trabajo (MIT).
-- 🔌 [gembridge-adapters](https://github.com/iglm/gembridge-adapters) — adaptadores de configuración MCP por cliente (MIT).
-- 🌉 [GemBridge](https://github.com/iglm/GemBridge) — fork de GemBridge (MIT).
-- 🌐 [iglm.github.io](https://iglm.github.io) — página de proyectos y apps agrícolas.
-
-## En qué estoy trabajando ahora
-
-- Libros técnicos gratuitos y artículos como embudo de autoridad.
-- Cursos prácticos y podcast a partir de capítulos verificados.
-- GemBridge + gembridge-companion: agentes remotos con misiones, evidencia, compuerta de entrega y ahorro de cuota.
-- Apps agrícolas offline-first para campo colombiano.
+*Lucas Mateo Tabares Franco — Sevilla, Valle del Cauca, Colombia.*
