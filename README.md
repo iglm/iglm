@@ -1,12 +1,34 @@
+<p align="center"><img src="assets/readme-hero.svg" alt="Lucas Mateo Tabares Franco — Lucas Mateo Tabares Franco" width="100%"></p>
+
+<p align="center">[![115 libros con DOI](https://img.shields.io/badge/115%20libros-DOI%20verificado-16a34a?style=flat-square)](https://github.com/iglm/lucas-mateo-books-catalog) [![Agentes verificables](https://img.shields.io/badge/agentes-verificables-0f3d24?style=flat-square)](https://github.com/iglm/agent-ops-verification) [![Last commit](https://img.shields.io/github/last-commit/iglm/iglm?style=flat-square&color=f59e0b)](https://github.com/iglm/iglm/commits) [![Author](https://img.shields.io/badge/author-Lucas%20Mateo%20Tabares%20Franco-7c4a12?style=flat-square)](https://lucasmateo.cloud)</p>
+
+<p align="center"><strong>Español</strong> · <a href="https://lucasmateo.cloud">lucasmateo.cloud</a> · <a href="https://github.com/iglm">Perfil de Lucas Mateo Tabares Franco</a></p>
+
 # Lucas Mateo Tabares Franco
 
-**Ingeniero Agrónomo** (Universidad de Caldas) · Autor y editor técnico · Constructor de agentes de IA y herramientas verificables
+**Ingeniero Agrónomo** (Universidad de Caldas), autor y editor técnico, extensionista cafetero y constructor de sistemas multiagente que trabajan con evidencia: quien produce no se aprueba, lo no verificado se marca y ningún agente se estanca en silencio.
 
-Trabajo donde se cruzan el campo, la ciencia abierta y el software: extensión rural en Colombia, libros técnicos con DOI, aplicaciones para productores y sistemas multiagente que no se estancan en silencio.
+## Arquitectura en una mirada
 
-- 🌐 Sitio y editorial: [lucasmateo.cloud](https://lucasmateo.cloud)
-- 🪪 ORCID: [0000-0002-9662-2087](https://orcid.org/0000-0002-9662-2087)
-- 📖 Catálogo en Zenodo: [Tabares Franco](https://zenodo.org/search?q=Tabares%20Franco)
+```mermaid
+flowchart LR
+  A["🌱 Campo y extensión"] --> B["📚 115 libros con DOI"]
+  A --> C["📱 Apps y herramientas"]
+  D["🤖 Agentes de IA"] --> E["✅ Verificación y evidencia"]
+  E --> F["🧩 Skills y MCP"]
+  B --> G["🌐 lucasmateo.cloud"]
+  C --> G
+  F --> G
+```
+
+## Qué incluye
+
+| Frente | Obra verificable | Entrada |
+|---|---|---|
+| 🤖 Agentes | Watchdogs, misiones, compuertas y cola restaurante | [agent-ops-verification](https://github.com/iglm/agent-ops-verification) |
+| 🌉 MCP | Companion, adaptadores y contribuciones a GemBridge | [gembridge-companion](https://github.com/iglm/gembridge-companion) |
+| 📚 Libros | 115 libros, 115 DOI Zenodo verificados | [Catálogo abierto](https://github.com/iglm/lucas-mateo-books-catalog) |
+| ☕ Campo | Finca Cafetera y herramientas de campo | [finca-bean-ledger](https://github.com/iglm/finca-bean-ledger) |
 
 ## Lo nuevo
 
