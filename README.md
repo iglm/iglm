@@ -25,6 +25,7 @@ flowchart LR
 
 | Frente | Obra verificable | Entrada |
 |---|---|---|
+| 🧠 Método | Cerebro público: errores, éxitos y soluciones | [cerebro-muse-publico](https://github.com/iglm/cerebro-muse-publico) |
 | 🤖 Agentes | Watchdogs, misiones, compuertas y cola restaurante | [agent-ops-verification](https://github.com/iglm/agent-ops-verification) |
 | 🌉 MCP | Companion, adaptadores y contribuciones a GemBridge | [gembridge-companion](https://github.com/iglm/gembridge-companion) |
 | 📚 Libros | 115 libros, 115 DOI Zenodo verificados | [Catálogo abierto](https://github.com/iglm/lucas-mateo-books-catalog) |
