@@ -63,6 +63,49 @@ Meta 2026–2027: **120 pull requests fusionados** en repositorios ajenos, con c
 - 📚 **Edición técnica:** autor y editor de libros de agricultura tropical en acceso abierto, con DOI propio.
 - 🤖 **Sistemas multiagente:** delegación con verificación, timbres de despertar, compuertas de evidencia y skills vendibles para agentes.
 
+## 🔀 Flujos de trabajo
+
+Tres miradas complementarias de cómo se organiza y se comprueba el trabajo que se enlaza desde este perfil: qué piezas hay, cómo se recorre una de ellas y cómo se decide si algo quedó bien hecho.
+
+### 1. Arquitectura
+
+```mermaid
+flowchart TB
+  A["Trabajo de campo y extensión"] --> B["Libros técnicos con DOI"]
+  A --> C["Apps y herramientas de campo"]
+  D["Método de delegación a agentes"] --> E["Mecanismos de verificación"]
+  E --> F["Skills y servidores MCP"]
+  B --> G["Vitrina pública: web y perfil"]
+  C --> G
+  F --> G
+  G --> H["Lector que puede comprobar la fuente"]
+```
+
+### 2. Flujo de trabajo / uso paso a paso
+
+```mermaid
+flowchart LR
+  A["1. Elegir un frente en la tabla"] --> B["2. Entrar al repositorio enlazado"]
+  B --> C["3. Leer su README y su licencia"]
+  C --> D["4. Probar la pieza o leer la obra"]
+  D --> E["5. Contrastar la evidencia: DOI, CI o ejemplo"]
+  E --> F["6. Reutilizar citando la fuente"]
+```
+
+### 3. Verificación y calidad
+
+```mermaid
+flowchart TB
+  A["Productor entrega con evidencia"] --> B{"¿Revisa otra persona o agente distinto?"}
+  B -->|No| C["No se aprueba: falta verificador"]
+  C --> A
+  B -->|Sí| D["Verificador contrasta contra la fuente"]
+  D --> E{"¿La evidencia sostiene la afirmación?"}
+  E -->|Sí| F["Se publica o se cierra con registro"]
+  E -->|No| G["Corrección concreta y nueva entrega"]
+  G --> A
+```
+
 ## Principios de trabajo
 
 Evidencia antes que afirmación · quien produce no se aprueba · lo no verificado se marca `[por verificar]` · código abierto con licencia clara · sin spam en contribuciones.
