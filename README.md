@@ -114,15 +114,6 @@ Evidencia antes que afirmación · quien produce no se aprueba · lo no verifica
 
 *Lucas Mateo Tabares Franco — Sevilla, Valle del Cauca, Colombia.*
 
+---
 
-## Estado, uso y privacidad (revisión 2026-12-13)
-
-**Qué hace:** Perfil de Lucas Mateo Tabares Franco: libros con DOI, agentes de IA, GemBridge, Agensi y apps de campo
-
-**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
-
-**Uso:** perfil público; los enlaces llevan a los repositorios y obras vigentes de cada frente.
-
-**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
-
-**Autor:** Lucas Mateo Tabares Franco.
+*Cierre (revisión 2026-12-13): activo y en mantenimiento por la casa. Uso: perfil público; los enlaces llevan a los repositorios y obras vigentes de cada frente. Sin claves, tokens ni datos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro. Autor: Lucas Mateo Tabares Franco.*
