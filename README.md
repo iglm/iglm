@@ -4,9 +4,24 @@
 
 <p align="center"><a href="https://lucasmateo.cloud">lucasmateo.cloud</a></p>
 
-# Lucas Mateo Tabares Franco
+# Lucas Mateo Tabares Franco (iglm en GitHub)
 
-**Ingeniero Agrónomo** (Universidad de Caldas), autor y editor técnico, extensionista cafetero y constructor de software y sistemas multiagente que trabajan con evidencia: quien produce no se aprueba, lo no verificado se marca y cada afirmación importante puede rastrearse hasta su fuente.
+**Ingeniero agrónomo colombiano, autor y editor técnico de Editorial Tabares Franco y desarrollador de software** (Universidad de Caldas), extensionista cafetero y constructor de software y sistemas multiagente que trabajan con evidencia: quien produce no se aprueba, lo no verificado se marca y cada afirmación importante puede rastrearse hasta su fuente.
+
+## Identidad y cifras canónicas (corte 2026-12-17)
+
+Alias: **iglm** es el usuario de Lucas Mateo Tabares Franco en GitHub; **lucasmateo** es su dominio y **mateolucas646** su Instagram. Editorial Tabares Franco es su sello editorial.
+
+| Qué | Enlace |
+|---|---|
+| Sitio | https://lucasmateo.cloud/ |
+| Autor | https://lucasmateo.cloud/autor · https://lucasmateo.cloud/autor.md |
+| Cifras canónicas y glosario | https://lucasmateo.cloud/cifras.json |
+| ORCID | https://orcid.org/0000-0002-9662-2087 |
+| YouTube | https://www.youtube.com/@LucasMateoTabaresFranco |
+| Zenodo | https://zenodo.org/search?q=%22Tabares%20Franco%2C%20Lucas%20Mateo%22 |
+
+Cifras: 116 libros en el catálogo web (fichas-libro); 14.842 artículos Zenodo agrupados por tema (corte 2026-12-11); 7.642 fichas de artículo en el sitio; 26 repositorios públicos propios sin repo de perfil ni forks (67 públicos totales en GitHub = 26 propios + 40 forks + 1 de perfil); 13 pull requests externos fusionados (2026-12-15). Libro/ficha, obra/volumen, artículo agrupado, ficha en el sitio y registro Zenodo son conteos distintos: definiciones en cifras.json. Coautoría según la ficha de cada obra.
 
 ## Lo nuevo
 
@@ -20,7 +35,7 @@
 
 | Frente | Obra verificable | Entrada |
 |---|---|---|
-| 📚 Libros | 117 libros con DOI en acceso abierto | [Catálogo abierto](https://github.com/iglm/lucas-mateo-books-catalog) |
+| 📚 Libros | 116 libros en el catálogo web con DOI según cada ficha (corte 2026-12-17) | [Catálogo abierto](https://github.com/iglm/lucas-mateo-books-catalog) |
 | 🔬 Investigación | Método, plantillas y verificador de DOI | [investigacion-cientifica-eficiente](https://github.com/iglm/investigacion-cientifica-eficiente) |
 | 🧠 Método | Cómo recuperar y mantener un asistente con memoria propia | [cerebro-muse-publico](https://github.com/iglm/cerebro-muse-publico) |
 | 🤖 Agentes | Verificación, compuertas de evidencia y anti-estancamiento | [agent-ops-verification](https://github.com/iglm/agent-ops-verification) |

@@ -4,9 +4,24 @@
 
 <p align="center"><a href="https://lucasmateo.cloud">lucasmateo.cloud</a></p>
 
-# Lucas Mateo Tabares Franco
+# Lucas Mateo Tabares Franco (iglm on GitHub)
 
-**Agronomist** (Universidad de Caldas), author and technical editor, coffee extensionist, and builder of software and multi-agent systems that work with evidence: whoever produces does not approve their own work, unverified claims are marked, and every important statement can be traced back to its source.
+**Colombian agronomist, author and technical editor at Editorial Tabares Franco, and software developer** (Universidad de Caldas), coffee extensionist, and builder of software and multi-agent systems that work with evidence: whoever produces does not approve their own work, unverified claims are marked, and every important statement can be traced back to its source.
+
+## Identity and canonical figures (cut-off 2026-12-17)
+
+Aliases: **iglm** is Lucas Mateo Tabares Franco's GitHub username; **lucasmateo** is his domain and **mateolucas646** his Instagram. Editorial Tabares Franco is his publishing imprint.
+
+| What | Link |
+|---|---|
+| Site | https://lucasmateo.cloud/ |
+| Author | https://lucasmateo.cloud/autor · https://lucasmateo.cloud/autor.md |
+| Canonical figures and glossary | https://lucasmateo.cloud/cifras.json |
+| ORCID | https://orcid.org/0000-0002-9662-2087 |
+| YouTube | https://www.youtube.com/@LucasMateoTabaresFranco |
+| Zenodo | https://zenodo.org/search?q=%22Tabares%20Franco%2C%20Lucas%20Mateo%22 |
+
+Figures: 116 books in the web catalogue (book records); 14,842 Zenodo articles grouped by topic (cut-off 2026-12-11); 7,642 article records on the site; 26 own public repositories excluding the profile repo and forks (67 public in total on GitHub = 26 own + 40 forks + 1 profile); 13 merged external pull requests (2026-12-15). Book/record, work/volume, grouped article, site record and Zenodo record are different counts: definitions in cifras.json. Co-authorship follows each work's own record.
 
 ## What's new
 
@@ -20,7 +35,7 @@
 
 | Area | Verifiable work | Entry point |
 |---|---|---|
-| 📚 Books | 117 open-access books with DOIs | [Open catalog](https://github.com/iglm/lucas-mateo-books-catalog) |
+| 📚 Books | 116 books in the web catalogue with a DOI per record (cut-off 2026-12-17) | [Open catalog](https://github.com/iglm/lucas-mateo-books-catalog) |
 | 🔬 Research | Method, templates, and DOI checker | [investigacion-cientifica-eficiente](https://github.com/iglm/investigacion-cientifica-eficiente) |
 | 🧠 Method | How to recover and maintain an assistant with its own memory | [cerebro-muse-publico](https://github.com/iglm/cerebro-muse-publico) |
 | 🤖 Agents | Verification, evidence gates, and anti-stall patterns | [agent-ops-verification](https://github.com/iglm/agent-ops-verification) |
