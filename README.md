@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/readme-hero.svg" alt="Lucas Mateo Tabares Franco" width="100%"></p>
 
-<p align="center"><strong>Español</strong> · <a href="README.en.md">English</a> · <a href="https://lucasmateo.cloud">lucasmateo.cloud</a></p>
+[Español](README.md) · [English](README.en.md) · [中文](README.zh-CN.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md)
+
+<p align="center"><a href="https://lucasmateo.cloud">lucasmateo.cloud</a></p>
 
 # Lucas Mateo Tabares Franco
 
